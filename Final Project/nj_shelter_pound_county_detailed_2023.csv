@@ -1,0 +1,115 @@
+﻿County,Facility_or_Label,Record_Type,Impounded_Dogs,Impounded_Cats,Impounded_Other,Redeemed_Dogs,Redeemed_Cats,Redeemed_Other,Adopted_Dogs,Adopted_Cats,Adopted_Other,Euthanized_Dogs,Euthanized_Cats,Euthanized_Other
+Atlantic,COUNTY TOTAL,county_total,414,161,0,8,4,0,353,125,0,24,0,0
+Atlantic,Atlantic County Animal Shelter,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Atlantic,Humane Society of Atlantic County,facility,414,161,0,8,4,0,353,125,0,24,0,0
+Bergen,COUNTY TOTAL,county_total,179,290,197,1,2,0,152,253,153,14,19,1
+Bergen,Bergen County Animal Shelter,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Bergen,"Ramapo Bergen Animal Refuge, Inc.",facility,179,290,197,1,2,0,152,253,153,14,19,1
+Bergen,Tyco Animal Control Services,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Burlington,COUNTY TOTAL,county_total,1274,2478,30,504,58,2,550,1409,18,89,474,0
+Burlington,Burlington County Animal Shelter,facility,1274,2288,30,504,58,2,550,1326,18,89,473,0
+Burlington,Friends of The Burlington County,facility,0,190,0,0,0,0,0,83,0,0,1,0
+Camden,COUNTY TOTAL,county_total,1671,3001,156,178,25,0,1437,2321,122,67,120,6
+Camden,Almost Home Animal Shelter,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Camden,Animal Adoption Center,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Camden,Animal Welfare Association,facility,862,1351,122,2,15,0,832,1208,122,12,36,6
+Camden,Friends of Camden Animal Shelter,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Camden,Homeward Bound Pet Adoption Center,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Camden,Voorhees Animal Orphange,facility,809,1650,34,176,10,0,605,1113,0,55,84,0
+Cape May,COUNTY TOTAL,county_total,244,920,0,80,57,0,119,342,0,9,28,0
+Cape May,Beacon Animal Rescue,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Cape May,Cape May County Animal Shelter &,facility,236,897,0,80,57,0,111,324,0,8,25,0
+Cape May,Cape May County Animal Welfare Society,facility,8,23,0,0,0,0,8,18,0,1,3,0
+Cape May,Humane Society of Ocean City,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Cumberland,COUNTY TOTAL,county_total,1555,2868,92,572,24,8,743,1091,31,112,311,9
+Cumberland,South Jersey Regional Animal Shelter,facility,1555,2868,92,572,24,8,743,1091,31,112,311,9
+Essex,COUNTY TOTAL,county_total,241,258,12,149,21,3,69,164,5,5,27,1
+Essex,Alex Caprio Animal Control Facility,facility,51,34,1,30,2,1,14,14,0,5,4,1
+Essex,Associated Humane Society - Newark,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Essex,Bloomfield Animal Shelter,facility,190,224,11,119,19,2,55,150,5,0,23,0
+Essex,East Orange Animal Pound,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Essex,Livingston Animal Shelter,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Essex,Montclair Twp. Animal Shelter,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Gloucester,COUNTY TOTAL,county_total,888,1665,118,390,77,3,245,546,90,128,433,4
+Gloucester,Gloucester County Animal Shelter,facility,888,1665,118,390,77,3,245,546,90,128,433,4
+Hudson,COUNTY TOTAL,county_total,0,0,0,0,0,0,0,0,0,0,0,0
+Hudson,Liberty Humane Society,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Hudson,New Jersey Humane Society,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Hudson,Secaucus Animal Shelter,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Hunterdon,COUNTY TOTAL,county_total,37,341,0,31,11,0,5,252,0,0,44,0
+Hunterdon,Animal Alliance of NJ,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Hunterdon,Glen Manor Veterinary Hospital,facility,37,23,0,31,7,0,5,8,0,0,4,0
+Hunterdon,Tabby's Place - Cat Sanctuary,facility,0,318,0,0,4,0,0,244,0,0,40,0
+Mercer,COUNTY TOTAL,county_total,424,1136,35,189,178,5,246,950,15,6,19,0
+Mercer,Ewing Township Animal Shelter,facility,199,881,1,60,161,0,163,736,1,0,7,0
+Mercer,Hamilton Township Animal Shelter,facility,225,255,34,129,17,5,83,214,14,6,12,0
+Mercer,Princeton Animal Hospital,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Mercer,Trenton Humane Law Enforcement,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Middlesex,COUNTY TOTAL,county_total,522,778,36,311,38,1,158,480,18,16,57,0
+Middlesex,"Angel Pets Animal Welfare Society, Inc.",facility,0,0,0,0,0,0,0,0,0,0,0,0
+Middlesex,Edison Municipal Animal Shelter,facility,359,697,33,193,37,1,137,452,16,13,53,0
+Middlesex,Old Bridge Animal Shelter,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Middlesex,Perth Amboy Animal Shelter,facility,163,81,3,118,1,0,21,28,2,3,4,0
+Middlesex,Woodbridge Township Animal Shelter,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Monmouth,COUNTY TOTAL,county_total,1572,2820,189,450,89,13,1027,2188,115,56,158,5
+Monmouth,Associated Humane Society - Tinton Falls,facility,295,711,55,51,13,1,194,550,36,20,49,3
+Monmouth,Monmouth County SPCA,facility,1277,2109,134,399,76,12,833,1638,79,36,109,2
+Morris,COUNTY TOTAL,county_total,2543,2251,220,184,66,9,1256,1481,155,85,59,18
+Morris,Animal Hospital of Roxbury,facility,49,80,0,5,0,0,2,1,0,2,2,0
+Morris,Chester Animal Hospital,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Morris,Denville Twp. Animal Shelter,facility,49,24,16,23,3,0,28,16,7,1,0,0
+Morris,Hodes Veterinary Group,facility,13,44,11,10,2,0,3,40,0,0,2,11
+Morris,Jefferson Township Municipal Pound,facility,25,56,1,19,1,0,5,28,1,0,0,0
+Morris,Kinnelon Volunteer Animal Shelter,facility,1,16,0,0,0,0,1,8,0,0,0,0
+Morris,Montville Animal Shelter,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Morris,Mount Pleasant Animal Shelter,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Morris,Parsippany Animal Shelter,facility,83,151,17,58,23,3,20,115,14,1,9,0
+Morris,Pequannock Towship Animal Shelter,facility,23,78,3,14,2,1,9,66,2,0,2,0
+Morris,Randolph Regional Animal Shelter,facility,80,92,25,36,15,0,32,40,5,0,9,0
+Morris,"Rockaway Animal Hospital, LLC",facility,3,17,1,2,3,0,1,0,0,0,2,1
+Morris,St. Hubert's Animal Welfare Center,facility,2217,1693,146,17,17,5,1155,1167,126,81,33,6
+Morris,Tri-Boro Animal Welfare,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Ocean,COUNTY TOTAL,county_total,1445,2373,239,641,126,3,587,1243,140,71,476,6
+Ocean,Associated Humane Society - Forked River,facility,239,518,172,49,15,1,148,391,108,18,35,5
+Ocean,Jersey Shore Animal Center,facility,84,85,0,0,0,0,80,87,0,2,3,0
+Ocean,Northern Ocean County Animal Facility,facility,528,1044,0,269,46,0,123,348,0,18,318,0
+Ocean,Southern Ocean County Animal Facility,facility,357,508,0,148,50,0,179,260,0,27,102,0
+Ocean,Toms River Animal Facility,facility,237,218,67,175,15,2,57,157,32,6,18,1
+Passaic,COUNTY TOTAL,county_total,908,1139,99,425,43,9,349,775,36,80,126,2
+Passaic,Alan Purcell Wayne Twp. Animal Shelter,facility,79,102,26,47,5,1,18,68,3,4,5,0
+Passaic,Clifton Animal Shelter,facility,178,210,23,105,5,1,40,139,8,17,31,1
+Passaic,Homeless Animal Adoption League,facility,0,40,0,0,0,0,0,42,0,0,0,0
+Passaic,North Jersey Community Animal,facility,120,172,15,93,5,1,13,83,9,7,43,0
+Passaic,Passaic Animal Shelter,facility,78,135,11,35,1,6,17,21,0,4,14,1
+Passaic,Paterson Animal Shelter,facility,403,352,0,123,6,0,238,326,0,42,20,0
+Passaic,West Milford Animal Shelter Society,facility,50,128,24,22,21,0,23,96,16,6,13,0
+Salem,COUNTY TOTAL,county_total,203,601,4,71,5,0,115,509,4,5,17,0
+Salem,Pennsville Township Animal Pound,facility,122,475,4,68,5,0,39,370,4,5,13,0
+Salem,Salem County Humane Society,facility,81,126,0,3,0,0,76,139,0,0,4,0
+Somerset,COUNTY TOTAL,county_total,232,391,0,58,16,0,157,342,0,14,14,0
+Somerset,All Pets Veterinary Hospital,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Somerset,Franklin Township Animal Shelter,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Somerset,S.A.V.E. - Friends to Homeless Animals,facility,232,391,0,58,16,0,157,342,0,14,14,0
+Somerset,Shake-A-Paw,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Somerset,Somerset Regional Animal Shelter,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Sussex,COUNTY TOTAL,county_total,525,1038,2,164,108,2,309,691,0,9,21,0
+Sussex,"Father John's Animal House, Inc.",facility,271,457,0,14,1,0,244,469,0,6,4,0
+Sussex,Hopatcong Animal Shelter,facility,109,162,1,49,13,1,44,101,0,0,0,0
+Sussex,Vernon Township Animal Control,facility,103,270,0,77,92,0,21,89,0,1,8,0
+Sussex,Wantage Township Pound,facility,42,149,1,24,2,1,0,32,0,2,9,0
+Union,COUNTY TOTAL,county_total,452,261,23,188,3,0,175,167,0,15,30,0
+Union,City of Elizabeth Animal Shelter,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Union,Friends of Linden Animal Shelter -,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Union,Plainfield Area Humane Society,facility,245,216,20,128,1,0,66,146,0,13,18,0
+Union,Shake-A-Paw,facility,107,0,0,8,0,0,98,0,0,0,0,0
+Union,Township of Union Animal Shelter,facility,100,45,3,52,2,0,11,21,0,2,12,0
+Warren,COUNTY TOTAL,county_total,645,644,222,171,18,2,381,309,53,10,7,2
+Warren,Common Sense for Animals,facility,602,642,222,132,16,2,379,308,53,10,7,2
+Warren,Happy Tails Inn,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Warren,Harmony Animal Hospital,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Warren,Phillipsburg Animal Facility,facility,0,0,0,0,0,0,0,0,0,0,0,0
+Warren,VCA Blairstown Animal Hospital,facility,43,2,0,39,2,0,2,1,0,0,0,0
+Warren,Warren Animal Hospital,facility,0,0,0,0,0,0,0,0,0,0,0,0
+All Counties,Grand Total,grand_total,15974,25414,1674,4765,969,60,8433,15638,955,815,2440,54
+Summary_Animal,,Impounded_All_Animals,Redeemed_All_Animals,Adopted_All_Animals,Euthanized_All_Animals,Impounded_Dog_Cat,Redeemed_Dog_Cat,Adopted_Dog_Cat,Euthanized_Dog_Cat,Impounded_Other,Redeemed_Other,Adopted_Other,Euthanized_Other,
+Summary_Value,,43062,5794,25026,3309,41388,5734,24071,3255,96,14,58,8,
